@@ -1,0 +1,7 @@
+{
+  "vinicius": {"name": "Vinícius Jr", "team": "Real Madrid", "goals": 0.55, "assists": 0.30, "shots_on": 3.2, "dribbles_won": 3.4, "pass_acc": 82, "top_speed_kmh": 36.5, "distance_m_per_min": 112, "sprints_per_10min": 6.0, "tackles_won": 0.8},
+  "saka": {"name": "Bukayo Saka", "team": "Arsenal", "goals": 0.35, "assists": 0.40, "shots_on": 2.8, "dribbles_won": 2.1, "pass_acc": 85, "top_speed_kmh": 35.2, "distance_m_per_min": 118, "sprints_per_10min": 5.5, "tackles_won": 1.2},
+  "doku": {"name": "Jérémy Doku", "team": "Man City", "goals": 0.15, "assists": 0.25, "shots_on": 1.8, "dribbles_won": 4.5, "pass_acc": 79, "top_speed_kmh": 37.1, "distance_m_per_min": 108, "sprints_per_10min": 6.8, "tackles_won": 0.6},
+  "leao": {"name": "Rafael Leão", "team": "AC Milan", "goals": 0.30, "assists": 0.25, "shots_on": 2.4, "dribbles_won": 3.8, "pass_acc": 80, "top_speed_kmh": 36.8, "distance_m_per_min": 105, "sprints_per_10min": 5.2, "tackles_won": 0.5},
+  "kvara": {"name": "Khvicha Kvaratskhelia", "team": "PSG", "goals": 0.35, "assists": 0.30, "shots_on": 2.6, "dribbles_won": 3.6, "pass_acc": 81, "top_speed_kmh": 34.8, "distance_m_per_min": 110, "sprints_per_10min": 5.0, "tackles_won": 0.7}
+}
